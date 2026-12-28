@@ -8,9 +8,9 @@ IT Technician (Tier 2 escalation) based in **Lubbock, TX**. I like keeping infra
 - **Networking:** UniFi (zone-based firewall), pfSense, VLAN segmentation, Tailscale
 - **Security:** T-Pot honeypot, Suricata IDS, egress filtering, SSH hardening
 - **Automation & monitoring:** n8n workflows (backup reports, uptime and disk alerts, inventory diffs), Bash, PowerShell
-- **Certifications:** CompTIA A+, CompTIA Network+
+- **Certifications:** CompTIA Network+
 
 ### Featured project
-**[HomeLab-Infrastructure-](https://github.com/kharn970/HomeLab-Infrastructure-)** is the full operations handover for my homelab. It covers architecture, runbooks, read-only inventory scripts, n8n monitoring, and a remediation roadmap.
+**[HomeLab-Infrastructure](https://github.com/kharn970/HomeLab-Infrastructure)** is the full operations handover for my homelab. It covers architecture, incident reports, read-only inventory scripts, n8n monitoring, and a remediation roadmap.
 
 Its newest section is an **internet-facing T-Pot honeypot** on dedicated hardware behind a pfSense DMZ firewall, with Suricata IDS, default-deny egress and documented containment tests.
