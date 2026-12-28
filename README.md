@@ -1,6 +1,6 @@
 # Hi, I'm Edward 👋
 
-IT Technician (Tier 2 escalation) based in **Lubbock, TX**. I like keeping infrastructure documented, monitored, and boring in the best way.
+Tier 2 Technician at an MSP, based in **Lubbock, TX**. I like keeping infrastructure documented, monitored, and boring in the best way.
 
 ### What I work with
 - **Virtualization:** Proxmox VE (3-node cluster), Windows Hyper-V, Proxmox Backup Server
